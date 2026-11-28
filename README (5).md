@@ -527,9 +527,7 @@ Depression is the largest drop among the big classes (recall 0.850 → 0.804, pr
 ## Demo / App
 A Streamlit web app lets you paste a patient review, optionally choose the drug, and see the three most likely conditions with their scores. With a known drug it uses the final text + drug model; with no drug, or a drug the model has not seen, it uses the text-only model, which is weaker (macro F1 0.737 on validation). It asks for at least 5 words, as the model was trained on reviews of that length, does not store or log what you type, and states that it is an educational demo, not medical advice.
 
-**Live app:** coming soon (the link will be added here).
-
-**Web app by Arshi Nisar.** Model and project by Praise Emma.
+**Web app by Arshi Nisar** ([GitHub](https://github.com/arshi246) | [LinkedIn](https://www.linkedin.com/in/arshi-n/)). Model and project by Praise Emma.
 
 Run it locally from the repository root (Python 3.13):
 ```bash
@@ -615,10 +613,8 @@ efficacy — this is self-reported survey data, not a clinical trial, and the wr
 should be careful not to imply medical advice.
 
 ## Future Work
-- [x] Complete the model comparisons (text-only, class weighting, drug name; see *Results*)
 - [ ] Try transformer embeddings (e.g. DistilBERT) beyond TF-IDF
 - [ ] Expand clinical error analysis with more examples (read actual misclassified reviews, not just rates)
-- [x] Streamlit app (review in, predicted condition out), see *Demo / App*
 - [ ] Drug ranking by patient-reported outcomes
 
 ## License
