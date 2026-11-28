@@ -1,7 +1,10 @@
+# The saved models in models/ were trained with these exact versions.
+# Other versions may not load them correctly.
+scikit-learn==1.7.2
+numpy==2.3.5
+scipy==1.16.3
+joblib==1.5.2
+# Not needed to load the saved models, so not pinned
 pandas
-numpy
 matplotlib
-scikit-learn
-scipy
-joblib
 jupyter
